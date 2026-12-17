@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.3](https://github.com/tuxpeople/tooler/compare/v1.0.2...v1.0.3) (2026-12-17)
+
+
+### Dependencies
+
+* update image alpine to v3.25.0 ([#13](https://github.com/tuxpeople/tooler/issues/13)) ([a5ed907](https://github.com/tuxpeople/tooler/commit/a5ed9071c888ae2dfc80923c3943ad40db1b9384))
+* update image alpine to v3.25.1 ([#15](https://github.com/tuxpeople/tooler/issues/15)) ([56b8727](https://github.com/tuxpeople/tooler/commit/56b8727b0ca55882dc0770529e1e8bc6ec030c64))
+
 ## [1.0.2](https://github.com/tuxpeople/tooler/compare/v1.0.1...v1.0.2) (2026-12-09)
 
 
